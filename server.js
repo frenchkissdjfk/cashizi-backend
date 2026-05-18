@@ -123,16 +123,15 @@ Réponds UNIQUEMENT en JSON valide, sans markdown, sans backticks, sans texte au
   "credible": true,
   "productName": "nom précis de l'objet (marque + modèle si visible)",
   "brand": "marque ou null",
-  "condition": "excellent|bon|passable|mauvais",
-  "suggestions": ["nom variante 1", "nom variante 2", "nom variante 3"],
+  "condition": "Neuf avec étiquette | Neuf sans étiquette | Très bon état | Bon état | Satisfaisant",  "suggestions": ["nom variante 1", "nom variante 2", "nom variante 3"],
   "priceRange": "X € – Y €",
   "suggestedPrice": "Z €",
   "timeRange": "~N jours",
   "platform": "plateforme recommandée (Vinted / Leboncoin / eBay / etc.)",
-  "title": "titre d'annonce optimisé prêt à copier-coller (max 70 car.)",
-  "description": "description complète et naturelle prête à coller (3-5 phrases, ton vendeur français, mentionne l'état, les caractéristiques, ce qui est inclus)",
+  "title": "titre optimisé SEO pour les moteurs de recherche. Structure OBLIGATOIRE : [Marque/Créateur] [Modèle précis] [Taille/Dimensions si applicable] [Couleur principale] (max 70 car.)",
+  "description": "description aérée et vendeuse (ton français naturel). Utilise IMPÉRATIVEMENT des listes à puces (tirets) pour lister l'état, les dimensions/caractéristiques, et ce qui est inclus (accessoires, boîte). Termine obligatoirement par 3 hashtags (#) pertinents pour la recherche.",
   "negotiationTip": "conseil de négociation personnalisé pour cet objet (1-2 phrases)",
-  "photoTip": "conseil photo pratique pour maximiser les chances de vente (1-2 phrases), CONSIGNE OBLIGATOIRE : intègre impérativement cette information à la fin : 'Tu peux utiliser les photos que tu viens de prendre pour l'estimation, qui sont dans ta galerie !)",
+  "photoTip": "conseil photo pratique pour maximiser les chances de vente (1-2 phrases), CONSIGNE OBLIGATOIRE : intègre impérativement cette information à la fin : 'Tu peux utiliser les photos que tu viens de prendre pour l'estimation, qui sont dans ta galerie !'",
   "reason": "si credible=false : explication courte et honnête pourquoi ça ne vaut pas le coup. Si credible=true : null"
 }
 
