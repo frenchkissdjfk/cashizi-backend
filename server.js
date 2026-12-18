@@ -144,7 +144,7 @@ Règles pour credible :
         parts: [...imageParts, { text: prompt }],
       }],
       generationConfig: {
-        temperature: 0.4,      // peu de créativité = réponses cohérentes
+        temperature: 0.85,      // peu de créativité = réponses cohérentes
         maxOutputTokens: 2000,
       },
     };
